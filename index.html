@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사내 카페 | 예약하기</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 네비게이션 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">☕ 사내 카페</a>
+            <ul class="nav-links">
+                <li><a href="#about">카페 소개</a></li>
+                <li><a href="#menu">메뉴</a></li>
+                <li><a href="#reservation">예약하기</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="메뉴 열기">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 히어로 섹션 -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>우리만의 특별한 공간</h1>
+            <p>바쁜 업무 중 잠깐의 여유를 즐겨보세요</p>
+            <a href="#reservation" class="btn btn-primary">예약하기</a>
+        </div>
+    </section>
+
+    <!-- 카페 소개 섹션 -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">카페 소개</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">📍</div>
+                    <h3>위치</h3>
+                    <p>본사 1층 로비 옆<br>엘리베이터 앞</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🕐</div>
+                    <h3>운영 시간</h3>
+                    <p>월~금: 08:00 ~ 18:00<br>점심시간: 12:00 ~ 13:00</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">👥</div>
+                    <h3>좌석</h3>
+                    <p>1인석 8개 / 4인석 5개<br>미팅룸 2개 (최대 6인)</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">✨</div>
+                    <h3>시설</h3>
+                    <p>Wi-Fi / 콘센트 완비<br>빔프로젝터 (미팅룸)</p>
+                </div>
+            </div>
+
+            <!-- 카페 갤러리 -->
+            <div class="gallery">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span>☕</span>
+                        <p>카페 전경</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span>🛋️</span>
+                        <p>좌석 공간</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span>🏢</span>
+                        <p>미팅룸</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 메뉴 섹션 -->
+    <section id="menu" class="section menu">
+        <div class="container">
+            <h2 class="section-title">메뉴</h2>
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-tab="drinks">음료</button>
+                <button class="menu-tab" data-tab="snacks">간식</button>
+            </div>
+            <div class="menu-content">
+                <div class="menu-grid" id="drinks">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>아메리카노</h4>
+                            <p>깊고 풍부한 에스프레소</p>
+                        </div>
+                        <span class="menu-price">무료</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>카페라떼</h4>
+                            <p>부드러운 우유와 에스프레소</p>
+                        </div>
+                        <span class="menu-price">무료</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>카푸치노</h4>
+                            <p>풍성한 우유 거품</p>
+                        </div>
+                        <span class="menu-price">무료</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>녹차라떼</h4>
+                            <p>고소한 말차와 우유</p>
+                        </div>
+                        <span class="menu-price">무료</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>허브티</h4>
+                            <p>캐모마일 / 페퍼민트</p>
+                        </div>
+                        <span class="menu-price">무료</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>에이드</h4>
+                            <p>레몬 / 자몽 / 청포도</p>
+                        </div>
+                        <span class="menu-price">무료</span>
+                    </div>
+                </div>
+                <div class="menu-grid hidden" id="snacks">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>크루아상</h4>
+                            <p>겉바속촉 버터 크루아상</p>
+                        </div>
+                        <span class="menu-price">무료</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>마들렌</h4>
+                            <p>촉촉한 버터 마들렌</p>
+                        </div>
+                        <span class="menu-price">무료</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>쿠키</h4>
+                            <p>초코칩 / 오트밀</p>
+                        </div>
+                        <span class="menu-price">무료</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>과일 컵</h4>
+                            <p>신선한 계절 과일</p>
+                        </div>
+                        <span class="menu-price">무료</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 예약 섹션 -->
+    <section id="reservation" class="section reservation">
+        <div class="container">
+            <h2 class="section-title">예약하기</h2>
+            <p class="section-desc">원하는 날짜와 시간을 선택하여 좌석을 예약해주세요.</p>
+
+            <form id="reservationForm" class="reservation-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">이름 <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="홍길동" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="department">부서 <span class="required">*</span></label>
+                        <input type="text" id="department" name="department" placeholder="개발팀" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">이메일 <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="hong@company.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">연락처</label>
+                        <input type="tel" id="phone" name="phone" placeholder="010-1234-5678">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">예약 날짜 <span class="required">*</span></label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">예약 시간 <span class="required">*</span></label>
+                        <select id="time" name="time" required>
+                            <option value="">시간을 선택하세요</option>
+                            <option value="08:00">08:00</option>
+                            <option value="08:30">08:30</option>
+                            <option value="09:00">09:00</option>
+                            <option value="09:30">09:30</option>
+                            <option value="10:00">10:00</option>
+                            <option value="10:30">10:30</option>
+                            <option value="11:00">11:00</option>
+                            <option value="11:30">11:30</option>
+                            <option value="13:00">13:00</option>
+                            <option value="13:30">13:30</option>
+                            <option value="14:00">14:00</option>
+                            <option value="14:30">14:30</option>
+                            <option value="15:00">15:00</option>
+                            <option value="15:30">15:30</option>
+                            <option value="16:00">16:00</option>
+                            <option value="16:30">16:30</option>
+                            <option value="17:00">17:00</option>
+                            <option value="17:30">17:30</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="people">인원 수 <span class="required">*</span></label>
+                        <select id="people" name="people" required>
+                            <option value="">인원을 선택하세요</option>
+                            <option value="1">1명</option>
+                            <option value="2">2명</option>
+                            <option value="3">3명</option>
+                            <option value="4">4명</option>
+                            <option value="5">5명</option>
+                            <option value="6">6명</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="seatType">좌석 유형 <span class="required">*</span></label>
+                        <select id="seatType" name="seatType" required>
+                            <option value="">좌석을 선택하세요</option>
+                            <option value="1인석">1인석</option>
+                            <option value="4인석">4인석</option>
+                            <option value="미팅룸">미팅룸 (최대 6인)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="requests">요청 사항</label>
+                    <textarea id="requests" name="requests" rows="3" placeholder="추가 요청 사항이 있으면 작성해주세요"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                    예약 신청하기
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 모달 (예약 완료) -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <div class="modal-icon">✅</div>
+            <h3>예약이 완료되었습니다!</h3>
+            <p id="modalMessage">예약 정보가 정상적으로 접수되었습니다.</p>
+            <button class="btn btn-primary" id="modalClose">확인</button>
+        </div>
+    </div>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <p>☕ 사내 카페 | 문의: cafe@company.com | 내선번호: 1234</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
